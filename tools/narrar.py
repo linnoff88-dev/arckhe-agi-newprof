@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Narração via inemavox (localhost:8010), engine chatterbox, voz rachel (default global).
+"""Narração via arckhevox (localhost:8010), engine chatterbox, voz rachel (default global).
 
 Uso: python3 narrar.py <projeto_dir>
   lê  <projeto_dir>/assets/txt/sN.txt  (forma-fala já revisada)
@@ -29,7 +29,7 @@ def mean_db(p):
 def narrar(dest, texto, voz=VOZ):
     ref = f'{REF_DIR}/{voz}.wav'
     cfg = {'text': texto, 'engine': 'chatterbox', 'voice': voz, 'lang': 'pt'}
-    b = '----inema' + uuid.uuid4().hex
+    b = '----arckhe' + uuid.uuid4().hex
     partes = [f'--{b}\r\nContent-Disposition: form-data; name="config_json"\r\n\r\n{json.dumps(cfg)}\r\n'.encode(),
               f'--{b}\r\nContent-Disposition: form-data; name="file"; filename="{voz}.wav"\r\n'
               f'Content-Type: audio/wav\r\n\r\n'.encode() + open(ref, 'rb').read() + b'\r\n',

@@ -39,5 +39,5 @@ _Baseado na análise de Nate B. Jones (AI News & Strategy Daily): 'GPT-6 Astra D
 
 ## s8 · 
 - **img:** cta
-- **tela:** CONTINUA EM INEMA.CLUB
-- **fala:** Isso é conteúdo do INEMA ponto CLUB. Acesse: inema ponto club.
+- **tela:** CONTINUA EM ARCKHé AI.CLUB
+- **fala:** Isso é conteúdo do ARCKHé AI ponto CLUB. Acesse: arckhe ponto club.

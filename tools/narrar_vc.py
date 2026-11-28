@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Narração via tts_direct.py (engine chatterbox-vc, voz rachel) — SEM passar pelo daemon do inemavox.
+"""Narração via tts_direct.py (engine chatterbox-vc, voz rachel) — SEM passar pelo daemon do arckhevox.
 
-Motivo (2026-09-07): o systemd-oomd mata o inemavox-api (e o chatterbox puro) por pressão de memória
+Motivo (2026-09-07): o systemd-oomd mata o arckhevox-api (e o chatterbox puro) por pressão de memória
 ao carregar o modelo T3; o chatterbox-vc (Edge TTS + conversão de timbre) carrega um modelo menor e passa.
 Cada chamada roda num scope systemd próprio (blast radius contido se o oomd matar).
 
@@ -9,7 +9,7 @@ Uso: python3 narrar_vc.py <projeto_dir>   (idempotente; grava assets/audio/sN.wa
 """
 import json, os, re, shutil, subprocess, sys, tempfile
 
-TTS = os.path.expanduser('~/projetos/inemavox/tts_direct.py')
+TTS = os.path.expanduser('~/projetos/arckhevox/tts_direct.py')
 REF = f'/home/nmaldaner/projetos/timesmkt3/media/voice-refs/{os.environ.get("VOZ", "rachel")}.wav'
 ENV = dict(os.environ, XDG_RUNTIME_DIR=f'/run/user/{os.getuid()}',
            DBUS_SESSION_BUS_ADDRESS=f'unix:path=/run/user/{os.getuid()}/bus')

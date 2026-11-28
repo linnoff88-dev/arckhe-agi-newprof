@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Envia texto/vídeo pro Telegram via @inemav3bot (token openpcbotv3, chat ALLOWED_CHAT_ID do openpcbotv2).
+"""Envia texto/vídeo pro Telegram via @arckhev3bot (token openpcbotv3, chat ALLOWED_CHAT_ID do openpcbotv2).
 
 Uso: python3 enviar.py texto "mensagem"
      python3 enviar.py video arquivo.mp4 "legenda" [WxH]

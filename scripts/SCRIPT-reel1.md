@@ -25,7 +25,7 @@ _Baseado na análise de Nate B. Jones (AI News & Strategy Daily): 'GPT-6 Astra D
 ## s5 · 
 - **img:** r1-s5
 - **tela:** Isso é <b>AGI</b>.<br/>Não é benchmark: é o <b>fim do método</b>.
-- **fala:** É por isso que o analista Nate B. Jones diz: a A G I chegou. Não é benchmark. É o fim de precisar dar o método pra máquina.
+- **fala:** é por isso que o analista Nate B. Jones diz: a A G I chegou. Não é benchmark. é o fim de precisar dar o método pra máquina.
 
 ## s6 · 
 - **img:** r1-s6
@@ -34,5 +34,5 @@ _Baseado na análise de Nate B. Jones (AI News & Strategy Daily): 'GPT-6 Astra D
 
 ## s7 · 
 - **img:** cta
-- **tela:** CONTINUA EM INEMA.CLUB
-- **fala:** Isso é conteúdo do INEMA ponto CLUB. Acesse: inema ponto club.
+- **tela:** CONTINUA EM ARCKHé AI.CLUB
+- **fala:** Isso é conteúdo do ARCKHé AI ponto CLUB. Acesse: arckhe ponto club.

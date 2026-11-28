@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>agi-newprof — from YouTube video to analysis, full video, and reels</title>
-<meta content="INEMA pipeline that turns a YouTube video into an analysis + full video (16:9 and 9:16) + 3 viral reels, with flux2-klein images (inemaimg), Agnes clips, inemavox narration, and HyperFrames rendering, delivered on Telegram." name="description"/>
+<meta content="ARCKHé AI pipeline that turns a YouTube video into an analysis + full video (16:9 and 9:16) + 3 viral reels, with flux2-klein images (arckheimg), Agnes clips, arckhevox narration, and HyperFrames rendering, delivered on Telegram." name="description"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
@@ -37,8 +37,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .arckhe:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -102,15 +102,15 @@
   .vid .cap span{color:var(--mut);font-size:.85rem}
   ol.pts{padding-left:1.2em;color:var(--txt)} ol.pts li{margin:.4em 0} ol.pts li span{color:var(--mut)}
 </style>
-<link href="https://inematds.github.io/agi-newprof/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/agi-newprof/guia/en/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/agi-newprof/guia/es/" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="./" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/agi-newprof/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/agi-newprof/guia/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/agi-newprof/guia/es/" hreflang="es" rel="alternate"/></head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="./" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <nav><div class="wrap">
 <a class="brand" href="#top"><span class="emoji">🎬</span> agi-newprof</a>
 <span class="sep">|</span>
 <span class="clubpro">
-<a class="inema" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="arckhe" href="https://linnoff88-dev.github.io" rel="noopener" target="_blank">ARCKHé AI.CLUB</a>
 <span class="sep">-</span>
-<a class="pro" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="pro" href="https://arckhe.pro" rel="noopener" target="_blank">PRO</a>
 </span>
 <div class="links">
 <a class="sec" href="#oque">What it is</a>
@@ -119,7 +119,7 @@
 <a class="sec" href="#fluxo">How it works</a>
 <a class="sec" href="#guia">User guide</a>
 <button aria-label="Toggle theme" class="tgl" id="themeToggle" title="Toggle theme">🌙</button>
-<a class="btn" href="https://github.com/inematds/agi-newprof" rel="noopener" target="_blank">GitHub</a>
+<a class="btn" href="https://github.com/linnoff88-dev/agi-newprof" rel="noopener" target="_blank">GitHub</a>
 </div>
 </div></nav>
 <header class="hero" id="top">
@@ -128,7 +128,7 @@
 <div>
 <span class="chip">YouTube video → analysis → video + reels</span>
 <h1>A 27-minute video becomes an analysis, <span class="amb">full video</span> and 3 reels.</h1>
-<p class="lead">Local INEMA pipeline: transcribes the source video, rewrites the script in PT-BR, generates images in inemaimg, animates the hooks in Agnes, narrates in inemavox, renders in HyperFrames, and delivers on Telegram.</p>
+<p class="lead">Local ARCKHé AI pipeline: transcribes the source video, rewrites the script in PT-BR, generates images in arckheimg, animates the hooks in Agnes, narrates in arckhevox, renders in HyperFrames, and delivers on Telegram.</p>
 <div class="cta">
 <a class="btn" href="#videos">Watch the videos</a>
 <a class="btn ghost" href="#guia">Start the guide</a>
@@ -140,7 +140,7 @@
 <section id="oque"><div class="wrap">
 <span class="chip">What it is</span>
 <h2>From link to video package, with no paid API</h2>
-<p class="sub">The first case was the video "GPT-6 Astra Doesn't Need Your Instructions Anymore", by Nate B. Jones (06/09/2026). It produced a complete video in two formats and three reels, all with an INEMA.CLUB CTA and credit to the original analysis.</p>
+<p class="sub">The first case was the video "GPT-6 Astra Doesn't Need Your Instructions Anymore", by Nate B. Jones (06/09/2026). It produced a complete video in two formats and three reels, all with an ARCKHé AI.CLUB CTA and credit to the original analysis.</p>
 <div class="grid g3">
 <div class="card"><h3>🧠 Analysis first</h3><p>Clean transcript with timestamps, thesis, chapters, and the 8 key points from the source video. The script starts there, not from a generic summary.</p></div>
 <div class="card"><h3>🖼️ Native image for each format</h3><p>47 scenes generated in flux2-klein at 1344×768 (16:9) and 768×1344 (9:16). No cropping horizontal footage to make it vertical.</p></div>
@@ -177,15 +177,15 @@
 <section id="fluxo"><div class="wrap">
 <span class="chip">How it works</span>
 <h2>Assembly line</h2>
-<p class="sub">Everything runs locally on the INEMA machine. A single script file (<code>scripts/roteiro.json</code>) drives the narration, on-screen text, and composition, and the actual duration of each WAV controls the timing.</p>
+<p class="sub">Everything runs locally on the ARCKHé AI machine. A single script file (<code>scripts/roteiro.json</code>) drives the narration, on-screen text, and composition, and the actual duration of each WAV controls the timing.</p>
 <div class="flow">
 <span>YouTube (watch)</span><span class="arr">→</span>
 <span>Analysis + roteiro.json</span><span class="arr">→</span>
-<span>Images · inemaimg</span><span class="arr">→</span>
+<span>Images · arckheimg</span><span class="arr">→</span>
 <span>Hero clips · Agnes</span><span class="arr">→</span>
-<span>Narration · inemavox</span><span class="arr">→</span>
+<span>Narration · arckhevox</span><span class="arr">→</span>
 <span>build.mjs → HyperFrames</span><span class="arr">→</span>
-<span>Telegram @inemav3bot</span>
+<span>Telegram @arckhev3bot</span>
 </div>
 <div class="grid g3" style="margin-top:26px">
 <div class="card"><h3>Layer 1 · image</h3><p>Full-bleed with Ken Burns and real crossfade (alternating tracks 5/6). Permanent scrim ensures text readability.</p></div>
@@ -196,10 +196,10 @@
 <section id="pre"><div class="wrap">
 <span class="chip">Prerequisites</span>
 <h2>What needs to be live</h2>
-<p class="sub">Local services in the INEMA ecosystem. No paid API key.</p>
+<p class="sub">Local services in the ARCKHé AI ecosystem. No paid API key.</p>
 <div class="grid g3">
-<div class="card"><h3>inemaimg</h3><p>Image server (flux2-klein) on port 8000.</p><pre><span class="k">curl</span> -s localhost:8000/health</pre></div>
-<div class="card"><h3>inemavox</h3><p>Local TTS. The rachel voice runs via <code>tts_direct.py</code> with the engine <code>chatterbox-vc</code>.</p><pre><span class="k">ls</span> ~/projetos/timesmkt3/media/voice-refs/rachel.wav</pre></div>
+<div class="card"><h3>arckheimg</h3><p>Image server (flux2-klein) on port 8000.</p><pre><span class="k">curl</span> -s localhost:8000/health</pre></div>
+<div class="card"><h3>arckhevox</h3><p>Local TTS. The rachel voice runs via <code>tts_direct.py</code> with the engine <code>chatterbox-vc</code>.</p><pre><span class="k">ls</span> ~/projetos/timesmkt3/media/voice-refs/rachel.wav</pre></div>
 <div class="card"><h3>HyperFrames + Agnes</h3><p>Node 22+, ffmpeg, headless Chrome; Agnes key in <code>agnes-nei/.env</code>.</p><pre><span class="k">npx</span> hyperframes doctor</pre></div>
 </div>
 </div></section>
@@ -218,7 +218,7 @@
 <pre><span class="k">python3</span> tools/escrever_txt.py   <span class="c"># roteiro.json → &lt;vídeo&gt;/assets/txt/sN.txt + SCRIPT.md</span></pre>
 </div></div>
 <div class="step"><div class="b">3</div><div>
-<h3>Generate the images in inemaimg</h3>
+<h3>Generate the images in arckheimg</h3>
 <p>Prompts in English, prose, no text in the image. Idempotent: delete a PNG to regenerate with a different seed.</p>
 <pre><span class="k">python3</span> tools/prompts.py &amp;&amp; <span class="k">python3</span> tools/gen_img.py img/prompts.json img</pre>
 </div></div>
@@ -229,7 +229,7 @@
 </div></div>
 <div class="step"><div class="b">5</div><div>
 <h3>Narrate with the rachel voice</h3>
-<p>Run the <code>tts_direct.py</code> from inemavox in its own scope and measures the duration and volume of each WAV (a failure is clearly reported if it comes out silent).</p>
+<p>Run the <code>tts_direct.py</code> from arckhevox in its own scope and measures the duration and volume of each WAV (a failure is clearly reported if it comes out silent).</p>
 <pre><span class="k">python3</span> tools/narrar_vc.py principal   <span class="c"># idem reel1 reel2 reel3</span></pre>
 </div></div>
 <div class="step"><div class="b">6</div><div>
@@ -240,13 +240,13 @@
 </div></div>
 <div class="step"><div class="b">7</div><div>
 <h3>Deliver on Telegram</h3>
-<p>Text and videos go to @inemav3bot. Above 49 MB, send a compressed copy and keep the master intact.</p>
+<p>Text and videos go to @arckhev3bot. Above 49 MB, send a compressed copy and keep the master intact.</p>
 <pre><span class="k">python3</span> tools/enviar.py video reel1/reel1-9x16.mp4 <span class="s">"legenda"</span> 1080x1920</pre>
 </div></div>
 </div></section>
 <section id="exemplos"><div class="wrap">
 <span class="chip">Examples</span>
-<h2>Scenes generated in inemaimg</h2>
+<h2>Scenes generated in arckheimg</h2>
 <p class="sub">Descriptive prose, amber and teal light, no text. All 47 were generated in about 6 s each with flux2-klein.</p>
 <div class="ex">
 <figure><img alt="A figure made of light assembling tools in a server corridor" src="../assets/p-s2.jpg"/><figcaption>"It chose the method, downloaded software, and set up the environment."</figcaption></figure>
@@ -259,16 +259,16 @@
 <span class="chip">Roadmap</span>
 <h2>Next steps</h2>
 <p class="sub">What already exists and what’s missing to become a factory.</p>
-<div class="phase"><div class="tag">Done</div><div class="d"><strong>Complete pipeline, one source video</strong><span>Analysis, 5 videos, delivery on Telegram, failure log (oomd × inemavox).</span></div></div>
+<div class="phase"><div class="tag">Done</div><div class="d"><strong>Complete pipeline, one source video</strong><span>Analysis, 5 videos, delivery on Telegram, failure log (oomd × arckhevox).</span></div></div>
 <div class="phase"><div class="tag">Next</div><div class="d"><strong>Assisted script</strong><span>Generate roteiro.json from the transcript, with human review only of the scenes.</span></div></div>
 <div class="phase"><div class="tag">After</div><div class="d"><strong>Direct publishing</strong><span>Post the reels to social media via Metricool from the same output folder.</span></div></div>
 </div></section>
 <footer>
 <div class="wrap">
-<div class="pill">inemaimg · flux2-klein</div><div class="pill">Agnes AI</div><div class="pill">inemavox</div><div class="pill">HyperFrames</div><div class="pill">Telegram</div>
+<div class="pill">arckheimg · flux2-klein</div><div class="pill">Agnes AI</div><div class="pill">arckhevox</div><div class="pill">HyperFrames</div><div class="pill">Telegram</div>
 <p style="margin-top:18px">agi-newprof · based on Nate B. Jones’s analysis ·
-      <a href="https://github.com/inematds/agi-newprof">inematds/agi-newprof</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+      <a href="https://github.com/linnoff88-dev/agi-newprof">linnoff88-dev/agi-newprof</a> ·
+      <a href="https://linnoff88-dev.github.io">ARCKHé AI.CLUB</a></p>
 </div>
 </footer>
 <script>

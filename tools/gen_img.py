@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Gera imagens no inemaimg (flux2-klein, localhost:8000) a partir de um JSON de prompts.
+"""Gera imagens no arckheimg (flux2-klein, localhost:8000) a partir de um JSON de prompts.
 
 Uso: python3 gen_img.py prompts.json outdir
   prompts.json = [{"id":"p-s1", "prompt":"...", "w":1344, "h":768, "seed":11}, ...]
@@ -8,7 +8,7 @@ Idempotente: pula o que já existe (apague o PNG pra regerar).
 import base64, json, os, sys, time, urllib.request
 
 URL = 'http://localhost:8000/generate'
-STYLE = (' Cinematic editorial photograph, dark moody atmosphere, deep navy blue shadows with warm amber '
+STYLE = (' Carckhetic editorial photograph, dark moody atmosphere, deep navy blue shadows with warm amber '
          'highlights and a subtle teal accent, volumetric light, shallow depth of field, film grain, '
          'no text, no letters, no watermark.')
 

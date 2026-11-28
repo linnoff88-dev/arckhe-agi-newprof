@@ -15,7 +15,7 @@ _Baseado na análise de Nate B. Jones (AI News & Strategy Daily): 'GPT-6 Astra D
 ## s3 · 
 - **img:** r2-s3
 - **tela:** Trabalho <b>sem fim</b>: lembra, decide o que importa, <b>volta sozinho</b>.
-- **fala:** É trabalho sem fim. O agente lembra o que aconteceu, decide se um evento novo importa, e volta ao trabalho sem ninguém chamar.
+- **fala:** é trabalho sem fim. O agente lembra o que aconteceu, decide se um evento novo importa, e volta ao trabalho sem ninguém chamar.
 
 ## s4 · 
 - **img:** r2-s4
@@ -34,5 +34,5 @@ _Baseado na análise de Nate B. Jones (AI News & Strategy Daily): 'GPT-6 Astra D
 
 ## s7 · 
 - **img:** cta
-- **tela:** CONTINUA EM INEMA.CLUB
-- **fala:** Isso é conteúdo do INEMA ponto CLUB. Acesse: inema ponto club.
+- **tela:** CONTINUA EM ARCKHé AI.CLUB
+- **fala:** Isso é conteúdo do ARCKHé AI ponto CLUB. Acesse: arckhe ponto club.
