@@ -39,5 +39,5 @@ _Baseado na análise de Nate B. Jones (AI News & Strategy Daily): 'GPT-6 Astra D
 
 ## s8 · 
 - **img:** cta
-- **tela:** CONTINUA EM ARCKHÉ AI.CLUB
+- **tela:** CONTINUA EM ARCKHÉ AI
 - **fala:** Isso é conteúdo do ARCKHÉ AI ponto CLUB. Acesse: arckhe ponto club.
