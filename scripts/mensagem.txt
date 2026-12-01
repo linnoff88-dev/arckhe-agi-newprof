@@ -21,4 +21,4 @@
 • reel2 — "O fim do prompt"
 • reel3 — "5 perguntas antes de confiar num agente"
 
-<b>Pipeline:</b> imagens flux2-klein no arckheimg (47 cenas) · clipes-herói image-to-video na Agnes (5) · narração rachel (arckhevox, chatterbox-vc) · composição/render HyperFrames · trilha CC0 (Freesound via arckhevox). Pasta: ~/projetos/output/agi-newprof/
+<b>Pipeline:</b> imagens flux2-klein no arckheimg (47 cenas) · clipes-herói image-to-video na Agnes (5) · narração rachel (arckhevox, chatterbox-vc) · composição/render HyperFrames · trilha CC0 (Freesound via arckhevox). Pasta: ~/projetos/output/arckhe-agi-newprof/

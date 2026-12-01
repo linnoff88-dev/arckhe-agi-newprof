@@ -4,11 +4,11 @@
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo + os 5 vídeos): **https://linnoff88-dev.github.io/agi-newprof/guia/**
+Guia completo (landing + passo a passo + os 5 vídeos): **https://linnoff88-dev.github.io/arckhe-agi-newprof/guia/**
 
 ## O que é
 
-Pipeline local ARCKHé AI que transforma um vídeo do YouTube em: análise do conteúdo, um vídeo completo
+Pipeline local ARCKHÉ AI que transforma um vídeo do YouTube em: análise do conteúdo, um vídeo completo
 narrado (16:9 e 9:16) e três reels 9:16, com imagens do **arckheimg** (flux2-klein), clipes-herói
 image-to-video da **Agnes**, narração **arckhevox** (voz rachel) e render **HyperFrames**, entregues
 no Telegram (@arckhev3bot).
@@ -25,4 +25,4 @@ Primeiro caso: "GPT-6 Astra Doesn't Need Your Instructions Anymore" (Nate B. Jon
 - `capa/capa.png` — capa oficial do catálogo.
 - `FALHAS.md` — registro de falhas (uma linha por falha).
 
-Os assets pesados (imagens, WAVs, masters em alta) vivem em `~/projetos/output/agi-newprof/`.
+Os assets pesados (imagens, WAVs, masters em alta) vivem em `~/projetos/output/arckhe-agi-newprof/`.

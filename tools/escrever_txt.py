@@ -9,7 +9,7 @@ for vid in ('principal', 'reel1', 'reel2', 'reel3'):
     v = R[vid]
     txt = os.path.join(vid, 'assets/txt'); os.makedirs(txt, exist_ok=True)
     md = [f'# {v["titulo"]}\n', f'_{R["fonte"]}_\n']
-    cenas = v['cenas'] + [{'img': 'cta', 'tela': 'CONTINUA EM ARCKHé AI.CLUB', 'fala': R['cta_fala']}]
+    cenas = v['cenas'] + [{'img': 'cta', 'tela': 'CONTINUA EM ARCKHÉ AI.CLUB', 'fala': R['cta_fala']}]
     for i, c in enumerate(cenas, 1):
         fala, mud = revisar(c['fala'])
         if mud:

@@ -2,22 +2,23 @@
 
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>agi-newprof — do vídeo do YouTube à análise, ao vídeo completo e aos reels</title>
-<meta content="Pipeline ARCKHé AI que transforma um vídeo do YouTube em análise + vídeo completo (16:9 e 9:16) + 3 reels virais, com imagens flux2-klein (arckheimg), clipes Agnes, narração arckhevox e render HyperFrames, entregue no Telegram." name="description"/>
+<meta content="Pipeline ARCKHÉ AI que transforma um vídeo do YouTube em análise + vídeo completo (16:9 e 9:16) + 3 reels virais, com imagens flux2-klein (arckheimg), clipes Agnes, narração arckhevox e render HyperFrames, entregue no Telegram." name="description"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -46,7 +47,7 @@
   nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
@@ -75,7 +76,7 @@
   pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
   pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px 1fr;gap:16px;margin-bottom:26px}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -102,15 +103,16 @@
   .vid .cap span{color:var(--mut);font-size:.85rem}
   ol.pts{padding-left:1.2em;color:var(--txt)} ol.pts li{margin:.4em 0} ol.pts li span{color:var(--mut)}
 </style>
-<link href="https://linnoff88-dev.github.io/agi-newprof/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/agi-newprof/guia/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/agi-newprof/guia/es/" hreflang="es" rel="alternate"/></head>
-<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="en/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-agi-newprof/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-agi-newprof/guia/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-agi-newprof/guia/es/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="en/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
 <nav><div class="wrap">
 <a class="brand" href="#top"><span class="emoji">🎬</span> agi-newprof</a>
 <span class="sep">|</span>
 <span class="clubpro">
-<a class="arckhe" href="https://linnoff88-dev.github.io" rel="noopener" target="_blank">ARCKHé AI.CLUB</a>
+<a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-agi-newprof" rel="noopener" target="_blank">ARCKHÉ AI.CLUB</a>
 <span class="sep">-</span>
-<a class="pro" href="https://arckhe.pro" rel="noopener" target="_blank">PRO</a>
+<a class="pro" href="https://linnoff88-dev.github.io/arckhe-agi-newprof" rel="noopener" target="_blank">PRO</a>
 </span>
 <div class="links">
 <a class="sec" href="#oque">O que é</a>
@@ -119,7 +121,7 @@
 <a class="sec" href="#fluxo">Como funciona</a>
 <a class="sec" href="#guia">Guia de uso</a>
 <button aria-label="Alternar tema" class="tgl" id="themeToggle" title="Alternar tema">🌙</button>
-<a class="btn" href="https://github.com/linnoff88-dev/agi-newprof" rel="noopener" target="_blank">GitHub</a>
+<a class="btn" href="https://github.com/linnoff88-dev/arckhe-agi-newprof" rel="noopener" target="_blank">GitHub</a>
 </div>
 </div></nav>
 <header class="hero" id="top">
@@ -128,7 +130,7 @@
 <div>
 <span class="chip">Vídeo do YouTube → análise → vídeo + reels</span>
 <h1>Um vídeo de 27 minutos vira análise, <span class="amb">vídeo completo</span> e 3 reels.</h1>
-<p class="lead">Pipeline local ARCKHé AI: transcreve o vídeo-fonte, reescreve o roteiro em PT-BR, gera as imagens no arckheimg, anima os ganchos na Agnes, narra no arckhevox, renderiza no HyperFrames e entrega no Telegram.</p>
+<p class="lead">Pipeline local ARCKHÉ AI: transcreve o vídeo-fonte, reescreve o roteiro em PT-BR, gera as imagens no arckheimg, anima os ganchos na Agnes, narra no arckhevox, renderiza no HyperFrames e entrega no Telegram.</p>
 <div class="cta">
 <a class="btn" href="#videos">Ver os vídeos</a>
 <a class="btn ghost" href="#guia">Começar o guia</a>
@@ -140,7 +142,7 @@
 <section id="oque"><div class="wrap">
 <span class="chip">O que é</span>
 <h2>Do link ao pacote de vídeos, sem API paga</h2>
-<p class="sub">O primeiro caso foi o vídeo "GPT-6 Astra Doesn't Need Your Instructions Anymore", de Nate B. Jones (06/09/2026). Saíram um vídeo completo em dois formatos e três reels, todos com CTA do ARCKHé AI.CLUB e crédito à análise original.</p>
+<p class="sub">O primeiro caso foi o vídeo "GPT-6 Astra Doesn't Need Your Instructions Anymore", de Nate B. Jones (06/09/2026). Saíram um vídeo completo em dois formatos e três reels, todos com CTA do ARCKHÉ AI.CLUB e crédito à análise original.</p>
 <div class="grid g3">
 <div class="card"><h3>🧠 Análise primeiro</h3><p>Transcrição limpa com timestamps, tese, capítulos e os 8 pontos do vídeo-fonte. O roteiro nasce daí, não de um resumo genérico.</p></div>
 <div class="card"><h3>🖼️ Imagem nativa por formato</h3><p>47 cenas geradas no flux2-klein em 1344×768 (16:9) e 768×1344 (9:16). Nada de cortar horizontal pra virar vertical.</p></div>
@@ -177,7 +179,7 @@
 <section id="fluxo"><div class="wrap">
 <span class="chip">Como funciona</span>
 <h2>Linha de montagem</h2>
-<p class="sub">Tudo roda local na máquina ARCKHé AI. Um único arquivo de roteiro (<code>scripts/roteiro.json</code>) alimenta narração, texto de tela e composição, e a duração real de cada WAV governa o timing.</p>
+<p class="sub">Tudo roda local na máquina ARCKHÉ AI. Um único arquivo de roteiro (<code>scripts/roteiro.json</code>) alimenta narração, texto de tela e composição, e a duração real de cada WAV governa o timing.</p>
 <div class="flow">
 <span>YouTube (watch)</span><span class="arr">→</span>
 <span>Análise + roteiro.json</span><span class="arr">→</span>
@@ -196,7 +198,7 @@
 <section id="pre"><div class="wrap">
 <span class="chip">Pré-requisitos</span>
 <h2>O que precisa estar no ar</h2>
-<p class="sub">Serviços locais do ecossistema ARCKHé AI. Sem chave de API paga.</p>
+<p class="sub">Serviços locais do ecossistema ARCKHÉ AI. Sem chave de API paga.</p>
 <div class="grid g3">
 <div class="card"><h3>arckheimg</h3><p>Servidor de imagem (flux2-klein) na porta 8000.</p><pre><span class="k">curl</span> -s localhost:8000/health</pre></div>
 <div class="card"><h3>arckhevox</h3><p>TTS local. A voz rachel roda via <code>tts_direct.py</code> com engine <code>chatterbox-vc</code>.</p><pre><span class="k">ls</span> ~/projetos/timesmkt3/media/voice-refs/rachel.wav</pre></div>
@@ -267,8 +269,8 @@
 <div class="wrap">
 <div class="pill">arckheimg · flux2-klein</div><div class="pill">Agnes AI</div><div class="pill">arckhevox</div><div class="pill">HyperFrames</div><div class="pill">Telegram</div>
 <p style="margin-top:18px">agi-newprof · baseado na análise de Nate B. Jones ·
-      <a href="https://github.com/linnoff88-dev/agi-newprof">linnoff88-dev/agi-newprof</a> ·
-      <a href="https://linnoff88-dev.github.io">ARCKHé AI.CLUB</a></p>
+      <a href="https://github.com/linnoff88-dev/arckhe-agi-newprof">linnoff88-dev/agi-newprof</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-agi-newprof">ARCKHÉ AI.CLUB</a></p>
 </div>
 </footer>
 <script>

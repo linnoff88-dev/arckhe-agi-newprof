@@ -4,11 +4,11 @@
 
 ## 📖 Usage guide
 
-Complete guide (landing page + step-by-step instructions + the 5 videos): **https://linnoff88-dev.github.io/agi-newprof/guia/en/**
+Complete guide (landing page + step-by-step instructions + the 5 videos): **https://linnoff88-dev.github.io/arckhe-agi-newprof/guia/en/**
 
 ## What it is
 
-An ARCKHé AI local pipeline that turns a YouTube video into: a content analysis, a full narrated video
+An ARCKHÉ AI local pipeline that turns a YouTube video into: a content analysis, a full narrated video
 (16:9 and 9:16), and three 9:16 reels, with images from **arckheimg** (flux2-klein), Agnes
 image-to-video hero clips, **arckhevox** narration (rachel voice), and **HyperFrames** rendering, delivered
 on Telegram (@arckhev3bot).
@@ -25,4 +25,4 @@ First case: "GPT-6 Astra Doesn't Need Your Instructions Anymore" (Nate B. Jones,
 - `capa/capa.png` — official catalog cover.
 - `FALHAS.md` — failure log (one line per failure).
 
-The large assets (images, WAVs, high-resolution masters) are stored in `~/projetos/output/agi-newprof/`.
+The large assets (images, WAVs, high-resolution masters) are stored in `~/projetos/output/arckhe-agi-newprof/`.
