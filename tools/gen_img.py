@@ -8,7 +8,7 @@ Idempotente: pula o que já existe (apague o PNG pra regerar).
 import base64, json, os, sys, time, urllib.request
 
 URL = 'http://localhost:8000/generate'
-STYLE = (' Carckhetic editorial photograph, dark moody atmosphere, deep navy blue shadows with warm amber '
+STYLE = (' Cinematic editorial photograph, dark moody atmosphere, deep navy blue shadows with warm amber '
          'highlights and a subtle teal accent, volumetric light, shallow depth of field, film grain, '
          'no text, no letters, no watermark.')
 

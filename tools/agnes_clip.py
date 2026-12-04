@@ -38,7 +38,7 @@ def main():
         def gv(dest, kf_a, kf_b, prompt, frames, tentativas=4, _w=body_w, _h=body_h):
             import urllib.error
             body = {'model': 'agnes-video-v2.0',
-                    'prompt': f'Smooth carckhetic camera move between the keyframes: {prompt}. '
+                    'prompt': f'Smooth cinematic camera move between the keyframes: {prompt}. '
                               f'Subtle natural motion, consistent scene, no new objects, no text.',
                     'num_frames': frames, 'frame_rate': P.FPS, 'seed': P.SEED,
                     'width': _w, 'height': _h,
