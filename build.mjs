@@ -90,9 +90,9 @@ function anim(c, at, p) {
 }
 const CTA_HTML = (p) => `
       <div class="cta-eyebrow" id="${p}-eye">CONTINUA EM</div>
-      <div class="cta-brand" id="${p}-brand"><span class="b1">INEMA</span><span class="bdotsep">.</span><span class="b2">CLUB</span></div>
+      <div class="cta-brand" id="${p}-brand"><span class="b1">ARCKHÉ</span><span class="bdotsep">.</span><span class="b2">CLUB</span></div>
       <div class="rule center" id="${p}-rule"></div>
-      <div class="cta-url mono" id="${p}-url"><span class="cta-globe">🌐</span>inema.club</div>`;
+      <div class="cta-url mono" id="${p}-url"><span class="cta-globe">🌐</span>arckhé.club</div>`;
 const CTA_ANIM = (at, p, dur) => [
   M.reveal(`#${p}-eye`, at(0.2), { y: -18, d: .5, ease: EASE.soft }),
   M.reveal(`#${p}-brand`, at(0.5), { scale: .7, d: .7, ease: "back.out(1.7)" }),
